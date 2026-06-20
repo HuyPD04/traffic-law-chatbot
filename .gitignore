@@ -1,0 +1,51 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments
+venv/
+env/
+.venv/
+ENV/
+
+# OS/IDEs
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!chatbot/.env.example
+
+# Logs
+logs/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Databases & Indexes
+*.db
+*.sqlite3
+*.index
+
+# Project specific data (raw, processed, indexes)
+data/raw/
+data/processed/
+data/indexes/
+chatbot/data/
+data_pipeline/data/
+.codex/
+.agents
+# Ignore project setup script
+dsp391m-traffic-law-chatbot/chatbot/project-setup.sh

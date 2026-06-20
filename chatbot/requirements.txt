@@ -1,0 +1,30 @@
+# AI Frameworks & LLMs
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+
+# Agents & Workflow
+langgraph
+langgraph-checkpoint-mongodb
+tavily-python
+
+# Databases & Storage
+chromadb
+neo4j
+pymongo
+
+# Utils & Config
+pydantic
+pydantic-settings
+python-dotenv
+loguru
+pytest
+pytest-asyncio
+sentence-transformers
+tqdm
+pymupdf4llm
+
+# UI & API
+fastapi
+uvicorn
